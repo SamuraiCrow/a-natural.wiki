@@ -19,13 +19,13 @@ function
 ## Derived Types
 
 ### Containers
-Class, Map (Ordered, Unordered and Constant*), Vector, List, SList* and Graph*
+Class, Map (Ordered, Unordered and Constant\*), Vector, List, SList\* and Graph\*
 
 ### Wrappers
-Dequeue, Map, Queue* and Tree*
+Dequeue, Map, Queue\* and Tree\*
 
 ### Code
-Method and Lamda
+Method and Lamda\*
 
 ## Algorithms
 Search and Sort
