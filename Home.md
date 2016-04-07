@@ -22,7 +22,7 @@ function
 Class, Map (Ordered, Unordered and Constant\*), Vector, List, SList\* and Graph\*
 
 ### Wrappers
-Dequeue, Map, Queue\* and Tree\*
+Dequeue, Box\*, Queue\* and Tree\*
 
 ### Code
 Method and Lamda\*
