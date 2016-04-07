@@ -12,17 +12,17 @@ IPTR
 Array, Struct, Set, Tuple and Enumeration
 
 ### Code
-function
+Function and Operator
 
 ***
 
 ## Derived Types
 
 ### Containers
-Class, Map (Ordered, Unordered and Constant\*), Vector, List, SList\* and Graph\*
+Class, Map (Ordered, Unordered and Perfect\*), Vector, List, SList\* and Graph\*
 
-### Wrappers
-Dequeue, Box\*, Queue\* and Tree\*
+### Wrappers and Abstractions
+Dequeue, Comparison\*, Iterator, Box\*, Queue\* and Tree\*
 
 ### Code
 Method and Lamda\*
