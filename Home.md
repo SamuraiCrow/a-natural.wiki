@@ -6,7 +6,7 @@
 BOOL, BYTE, UBYTE, WORD, UWORD, LONG, ULONG, LLONG and ULLONG
 
 ### Typeless Pointer
-IPTR
+[IPTR](IPTR), [APTR](APTR) and [BPTR](BPTR)
 
 ### Primitive Structure
 Array, Struct, Tuple and Enumeration
