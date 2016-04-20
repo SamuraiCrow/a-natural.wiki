@@ -19,7 +19,7 @@ Function and Operator
 ## Derived Types
 
 ### Containers
-Class, Map (Ordered, Unordered and [Perfect](Perfect)\*), Vector, List, SList\* and Graph\*
+Class, Map (Ordered, [Unordered](Unordered-Map) and [Perfect](Perfect)\*), Vector, List, SList\* and Graph\*
 
 ### Wrappers and Abstractions
 Dequeue, [Comparison](Comparison-interface-class)\*, Iterator, Box\*, Queue\*, Heap\* and Tree\*
