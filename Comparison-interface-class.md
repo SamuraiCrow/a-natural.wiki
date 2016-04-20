@@ -1,0 +1,2 @@
+# Comparison
+This is just an import of the Comparable interface from Java.  It is a pure virtual class with one function:  this->compare(x).  The result is a processor-specific representation of condition codes.
