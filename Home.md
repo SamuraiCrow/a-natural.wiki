@@ -22,7 +22,7 @@ Function and Operator
 Class, Map (Ordered, Unordered and Perfect\*), Vector, List, SList\* and Graph\*
 
 ### Wrappers and Abstractions
-Dequeue, Comparison\*, Iterator, Box\*, Queue\*, Heap\* and Tree\*
+Dequeue, [Comparison](Comparison)\*, Iterator, Box\*, Queue\*, Heap\* and Tree\*
 
 ### Code
 Method and Lamda\*
