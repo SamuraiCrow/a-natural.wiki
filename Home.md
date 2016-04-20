@@ -1,4 +1,5 @@
-# Welcome to the **A Natural** framework wiki!
+# Welcome to the **A Natural** wiki!
+[Dependencies](Build-Dependencies) are minimal for this framework.
 
 ## Primitive Types
 
