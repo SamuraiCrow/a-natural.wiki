@@ -1,2 +1,0 @@
-# Perfect hashing
-Perfect maps are fixed hashes derived from the [C Minimal Perfect Hash](http://cmph.sourceforge.net/) library.  They are created by passing an [unordered map](Unordered-Map) to the factory method.  Since the hash is fixed, it is optimized for faster access.  To create a minimal perfect hash takes time so it is only recommended when it will be accessed repeatedly.
