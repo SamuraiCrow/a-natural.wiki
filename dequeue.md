@@ -1,0 +1,2 @@
+# Double-Ended Queue
+While similar to the unidirectional [queue](queue), this allows insertion and removal at both ends.  This must work for both the standard [List](List) and [IList](IList).  It is part of the C++14 standard template library.
