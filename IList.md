@@ -1,0 +1,2 @@
+# Invasive Doubly-Linked List
+This is a lighter alternative to the standard List in that each node inherits from the IListNode class thus allowing the links to be embedded in the contained class itself.
