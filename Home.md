@@ -23,7 +23,7 @@ Function and Operator
 Class, Map ([Ordered](Ordered-Map), [Unordered](Unordered-Map) and [Perfect](Perfect-Map)\*), Vector, [List](List), [SList](SList)\*, [IList](IList)\* and Graph\*
 
 ### Wrappers and Abstractions
-Dequeue, [Comparison](Comparison-interface-class)\*, Iterator, Box\*, Queue\*, Heap\* and Tree\*
+[Dequeue](Dequeue), [Comparison](Comparison-interface-class)\*, Iterator, Box\*, [Queue](Queue)\*, Heap\* and Tree\*
 
 ### Code
 Method and Lambda\*
