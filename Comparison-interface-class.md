@@ -1,2 +1,4 @@
 # Comparison
-This is just an import of the Comparable interface from Java.  It is a class with one pure virtual function called from the factory method:  compare(x,y).  The result is a processor-specific representation of condition codes stored internally in the class.  The methods for accessing the comparison are the common condition codes and return boolean flags.
+This is an import of the Comparable interface from Java.  It is a class with one pure virtual function called from the factory method:  compare(x,y).  The result is a processor-specific representation of condition codes stored internally in the class.  The methods for accessing the comparison are the common condition codes and return boolean flags via methods.
+
+Note that while Java uses -1, 0 and 1 to keep track of less, equal and greater conditions, this implementation is more processor specific to allow the use of the multiple condition code registers on PPC and the ability to move the condition code register to another register on 68k.
