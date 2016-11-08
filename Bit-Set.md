@@ -1,0 +1,2 @@
+# Bit Set
+Known to LLVM developers as the BitVector, it stores membership in a variable length array of packed Boolean values.  It is implemented in two parts:  The enumerator keeps track of how many bits are in the vector and assigns a new index every time a new unique member is instantiated.  The allocation makes an array of ULONG variables containing 32 bits each.
