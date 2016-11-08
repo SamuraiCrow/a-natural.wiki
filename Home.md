@@ -20,7 +20,7 @@ Function and Operator
 ## Derived Types
 
 ### Containers
-Class, Map ([Ordered](Ordered-Map), [Unordered](Unordered-Map) and [Perfect](Perfect-Map)\*), Vector, [List](List), [SList](SList)\*, [IList](IList)\*, Sets\* ([bit](Bit-Set), [hash](Hash-Set) ) and Graph\*
+Class, Map ([Ordered](Ordered-Map), [Unordered](Unordered-Map) and [Perfect](Perfect-Map)\*), Vector, [List](List), [SList](SList)\*, [IList](IList)\*, Sets\* ([bit](Bit-Set) and [hash](Hash-Set) ) and Graph\*
 
 ### Wrappers and Abstractions
 [Dequeue](Dequeue), [Comparison](Comparison-interface-class)\*, Iterator, Box\*, [Queue](Queue)\*, Heap\* and Tree\*
