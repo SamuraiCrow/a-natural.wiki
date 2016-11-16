@@ -7,7 +7,7 @@
 BOOL, BYTE, UBYTE, WORD, UWORD, LONG, ULONG, LLONG and ULLONG
 
 ### Typeless Pointer
-[IPTR](IPTR), [APTR](APTR) and [BPTR](BPTR)
+[IPTR](IPTR) should be used in all new code.  [APTR](APTR) and [BPTR](BPTR) are considered deprecated.
 
 ### Primitive Structure
 Array, Struct, Tuple and Enumeration
